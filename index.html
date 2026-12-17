@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jenny Park product imagery</title>
+<meta name="claude:search" content="Portfolio site for Jenny Park, AI product imagery and creative design. It shows original product photographs beside images generated in Higgsfield, with five short films playing together at the top, a draggable before and after slider, close crops of materials, and a full-screen viewer with zoom. Ivory editorial layout with serif headlines.">
+<meta name="description" content="Selected AI-assisted product studies and commercial imagery by Jenny Park, created in Higgsfield.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<link rel="preload" href="assets/fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#fidelity">Skip to the work</a>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="nav-name" href="#top">Jenny Park</a>
+    <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <nav id="nav-links" class="nav-links" aria-label="Sections">
+      <a href="#fidelity">Fidelity</a>
+      <a href="#materials">Materials</a>
+      <a href="#top">Films</a>
+      <a href="#approach">Approach</a>
+      <a href="#contact">Availability</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-head">
+      <div class="hero-title">
+        <p class="eyebrow">AI Product Imagery &amp; Creative Design</p>
+        <h1 id="hero-title">Product Fidelity. <em>Creative Freedom.</em></h1>
+      </div>
+      <p class="hero-copy">Selected AI-assisted product studies, editorial imagery and film, created by Jenny Park using Higgsfield.</p>
+    </div>
+    <div class="wall" id="films" aria-label="Films generated in Higgsfield"></div>
+    <dl class="facts">
+      <div><dt>Tool</dt><dd>Higgsfield</dd></div>
+      <div><dt>Volume</dt><dd>10,185 images generated in the past 12 months</dd></div>
+      <div><dt>Open to</dt><dd>A paid test on your references</dd></div>
+    </dl>
+  </section>
+
+  <section class="section" id="fidelity" aria-labelledby="fidelity-title">
+    <div class="wrap">
+      <header class="section-head grid">
+        <p class="index">01</p>
+        <h2 id="fidelity-title">Product fidelity</h2>
+        <p class="section-intro">Each study starts from the original product photograph. The reference is shown beside the result, so shape, construction and finish can be compared directly.</p>
+      </header>
+      <div id="projects"></div>
+    </div>
+  </section>
+
+  <section class="section" id="materials" aria-labelledby="materials-title">
+    <div class="wrap">
+      <header class="section-head grid">
+        <p class="index">02</p>
+        <h2 id="materials-title">Material studies</h2>
+        <p class="section-intro">Crops taken directly from the images above, without upscaling. Open any crop to see the full frame.</p>
+      </header>
+      <div class="grid studies" id="studies"></div>
+    </div>
+  </section>
+
+  <section class="section" id="approach" aria-labelledby="approach-title">
+    <div class="wrap">
+      <header class="section-head grid">
+        <p class="index">03</p>
+        <h2 id="approach-title">Approach</h2>
+        <p class="section-intro">The same four steps for every product.</p>
+      </header>
+      <ol class="steps grid">
+        <li>
+          <p class="step-n">01</p>
+          <h3>Product analysis</h3>
+          <p>I study the original product's proportions, construction, materials, branding and distinctive details before developing the visual direction.</p>
+        </li>
+        <li>
+          <p class="step-n">02</p>
+          <h3>Reference &amp; art direction</h3>
+          <p>I define the composition, lighting, environment, camera perspective and visual mood around the product.</p>
+        </li>
+        <li>
+          <p class="step-n">03</p>
+          <h3>Generation &amp; refinement</h3>
+          <p>I use reference-guided generation in Higgsfield and refine the image over several iterations.</p>
+        </li>
+        <li>
+          <p class="step-n">04</p>
+          <h3>Quality control</h3>
+          <p>I compare each result against the original references, checking product shape, materials, branding, proportions and consistency across the set.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="closing" id="contact" aria-labelledby="closing-title">
+    <div class="wrap grid">
+      <h2 id="closing-title">Available for selected product imagery and editorial projects.</h2>
+      <div class="closing-side">
+        <p>Open to a paid test using your original product references.</p>
+        <p class="closing-name">Jenny Park</p>
+        <p class="small">All communication and project arrangements through Upwork.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-in">
+    <p>Generated imagery created in Higgsfield by Jenny Park.</p>
+    <p>Reference photographs belong to their respective brands and are shown for comparison only.</p>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+  <div class="lb-bar">
+    <p class="lb-count" id="lb-count" aria-live="polite"></p>
+    <div class="lb-actions">
+      <button type="button" id="lb-zoom" aria-pressed="false">Zoom to 100%</button>
+      <button type="button" id="lb-close">Close</button>
+    </div>
+  </div>
+  <div class="lb-stage" id="lb-stage" tabindex="0" aria-label="Image. Press Z to zoom, arrow keys to change image.">
+    <img id="lb-img" alt="">
+    <video id="lb-video" controls playsinline muted loop hidden></video>
+  </div>
+  <button type="button" class="lb-nav lb-prev" id="lb-prev" aria-label="Previous image">Prev</button>
+  <button type="button" class="lb-nav lb-next" id="lb-next" aria-label="Next image">Next</button>
+</div>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
